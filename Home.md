@@ -2,3 +2,7 @@ Bienvenidos a este humilde repositorio, con los "trasteos" de un aprendiz de mak
 
 * CucoPCB
 * Circuito Bit
+* Display de 7 segmentos modelo 1
+* Display de 7 segmentos modelo 2
+*
+* 
