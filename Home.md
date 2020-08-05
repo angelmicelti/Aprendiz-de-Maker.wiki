@@ -6,5 +6,5 @@ Bienvenidos a este humilde repositorio, con los "trasteos" de un aprendiz de mak
 * [Display de 7 segmentos modelo 2](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/4.-Display-de-7-segmentos-modelo-2)
 * [Panel con 8 interruptores](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/5.-Panel-con-8-interruptores)
 * [Panel con 4 pulsadores](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/6.-Placa-con-4-pulsadores)  
-* [Switch de 8 contactos]()
+* [Switch de 8 contactos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/7.-Switch-de-8-contactos)
 
