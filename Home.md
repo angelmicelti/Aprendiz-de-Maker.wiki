@@ -1,4 +1,4 @@
-Bienvenidos a este humilde repositorio, con los "trasteos" de un aprendiz de maker.
+Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un aprendiz de maker.
 
 * [CucoPCB](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/1.-CucoPCB)
 * [Circuito Bit](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/2.-Circuito-bit)
