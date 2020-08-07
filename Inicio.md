@@ -1,6 +1,6 @@
 Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un aprendiz de maker.
 
-* [CucoCB](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/1.-CucoPCB)
+* [CucoCB](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/1.-CucoCB)
 * [Circuito Bit](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/2.-Circuito-bit)
 * [Display de 7 segmentos modelo 1](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/3.-Display-de-7-segmentos-modelo-1)
 * [Display de 7 segmentos modelo 2](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/4.-Display-de-7-segmentos-modelo-2)
