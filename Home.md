@@ -16,7 +16,7 @@ Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un apre
 
 * [Pulsador montado en clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/11.-Pulsador-montado-en-clema)  
 
-* [Panel con 8 ledes](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/10.-Panel-con-8-ledes)
+* [LED activado por transistor](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/12.-LED-con-transistor-soldado-sobre-placa-universal)
 
 
 
