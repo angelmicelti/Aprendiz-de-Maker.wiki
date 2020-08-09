@@ -12,5 +12,11 @@ Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un apre
 * [Panel con 4 pulsadores](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/07.-Panel-con-4-pulsadores)  
 * [Switch de 8 contactos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/08.-Switch-de-8-contactos)
 * [Led bicolor sobre clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/09.-Led-bicolor-sobre-clema)
+* [Panel con 8 ledes](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/10.-Panel-con-8-ledes)  
+
+* [Pulsador montado en clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/11.-Pulsador-en-clema)  
+
 * [Panel con 8 ledes](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/10.-Panel-con-8-ledes)
+
+
 
