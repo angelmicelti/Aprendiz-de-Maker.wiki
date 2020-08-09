@@ -14,7 +14,7 @@ Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un apre
 * [Led bicolor sobre clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/09.-Led-bicolor-sobre-clema)
 * [Panel con 8 ledes](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/10.-Panel-con-8-ledes)  
 
-* [Pulsador montado en clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/11.-Pulsador-en-clema)  
+* [Pulsador montado en clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/11.-Pulsador-montado-en-clema)  
 
 * [Panel con 8 ledes](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/10.-Panel-con-8-ledes)
 
