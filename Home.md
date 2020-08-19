@@ -16,7 +16,9 @@ Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un apre
 
 * [Pulsador montado en clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/11.-Pulsador-montado-en-clema)  
 
-* [LED activado por transistor](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/12.-LED-con-transistor-soldado-sobre-placa-universal)
+* [LED activado por transistor](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/12.-LED-con-transistor-soldado-sobre-placa-universal)   
+
+* [Uso de clemas en circuitos sencillos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/13.-Uso-de-clemas-en-circuitos-sencillos)
 
 
 
