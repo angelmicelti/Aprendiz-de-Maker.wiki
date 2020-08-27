@@ -1,4 +1,6 @@
-Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un aprendiz de maker.
+Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un aprendiz de maker.  
+
+Electrónica analógica, electrónica digital, impresión 3D... siempre ensayando y aprendiendo.
 
 * [CucoCB](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/01.-CucoCB)
 * [Circuito Bit](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/02.-Circuito-bit)
