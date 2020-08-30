@@ -2,7 +2,7 @@ Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un apre
 
 Electrónica analógica, electrónica digital, impresión 3D... siempre ensayando y aprendiendo.
 
-## * [CucoCB](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/01.-CucoCB)
+* ## [CucoCB](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/01.-CucoCB)
 ## * [Circuito Bit](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/02.-Circuito-bit)
 ## * [Display de 7 segmentos modelo 1](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/03.-Display-de-7-segmentos-modelo-1)
 ## * [Display de 7 segmentos modelo 2](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/04.-Display-de-7-segmentos-modelo-2)  
