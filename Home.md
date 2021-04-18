@@ -14,4 +14,6 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Panel con 8 ledes](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/10.-Panel-con-8-ledes)  
 * ## [Pulsador montado en clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/11.-Pulsador-montado-en-clema)  
 * ## [LED activado por transistor](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/12.-LED-con-transistor-soldado-sobre-placa-universal)   
-* ## [Uso de clemas en circuitos sencillos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/13.-Uso-de-clemas-en-circuitos-sencillos)
+* ## [Uso de clemas en circuitos sencillos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/13.-Uso-de-clemas-en-circuitos-sencillos)  
+
+<a href='https://ko-fi.com/P5P44C9C3' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=2' border='0' alt='Invítame a un café' /></a>
