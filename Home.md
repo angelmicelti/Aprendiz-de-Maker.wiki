@@ -7,13 +7,14 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Display de 7 segmentos modelo 1](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/03.-Display-de-7-segmentos-modelo-1)
 * ## [Display de 7 segmentos modelo 2](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/04.-Display-de-7-segmentos-modelo-2)  
 * ## [Display de 7 segmentos modelo 3](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/05.-Display-de-7-segmentos-modelo-3)  
-* ## [PCB universal con 8 interruptores](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/06.-Panel-con-8-interruptores)
-* ## [PCB universal con 4 pulsadores](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/07.-Panel-con-4-pulsadores)  
-* ## [Switch de 8 contactos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/08.-Switch-de-8-contactos)
+* ## [PCB universal con 8 interruptores](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/06.-PCB-universal-con-8-interruptores)
+* ## [PCB universal con 4 pulsadores](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/07.-PCB-universal-con-4-pulsadores)  
+* ## [Switch de 8 contactos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/08.-DIL-con-8-switches)
 * ## [Led bicolor sobre clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/09.-Led-bicolor-sobre-clema)
 * ## [Panel con 8 ledes](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/10.-Panel-con-8-ledes)  
 * ## [Pulsador montado en clema](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/11.-Pulsador-montado-en-clema)  
 * ## [LED activado por transistor](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/12.-LED-con-transistor-soldado-sobre-placa-universal)   
 * ## [Uso de clemas en circuitos sencillos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/13.-Uso-de-clemas-en-circuitos-sencillos)  
+* ## [Jeringóforo](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/14
 
 <a href='https://ko-fi.com/P5P44C9C3' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=2' border='0' alt='Invítame a un café' /></a>
