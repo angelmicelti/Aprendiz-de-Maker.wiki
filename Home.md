@@ -18,5 +18,7 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Jeringóforo](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/14.-Jeringóforo)
 * ## [Semáforo impreso en 3D](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/15.-Semáforo-impreso-en-3D). 
 * ## [Indicador de ascensor](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/16.-Indicador-de-ascensor)
+* ## [Entrenador eléctrico](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/17.-Entrenador-el%C3%A9ctrico)
+
 
 <a href='https://ko-fi.com/P5P44C9C3' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=2' border='0' alt='Invítame a un café' /></a>
