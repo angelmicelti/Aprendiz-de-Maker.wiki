@@ -18,7 +18,7 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Jeringóforo](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/14.-Jeringóforo)
 * ## [Semáforo impreso en 3D](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/15.-Semáforo-impreso-en-3D)   
 * ## [Indicador de ascensor](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/16.-Indicador-de-ascensor)
-* ## [Entrenador eléctrico](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/17.-Entrenador-el%C3%A9ctrico). 
+* ## [Entrenador eléctrico](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/17.-Entrenador-el%C3%A9ctrico) 
 * ## [Llave digital didáctica](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/18.-Llave-digital)
 
 
