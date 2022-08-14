@@ -20,6 +20,7 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Indicador de ascensor](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/16.-Indicador-de-ascensor)
 * ## [Entrenador eléctrico](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/17.-Entrenador-el%C3%A9ctrico) 
 * ## [Llave digital didáctica](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/18.-Llave-digital)
+* ## [Banco de pruebas para barras de ledes](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/19.-Barras-de-ledes-sobre-PCB)
 
 
 <a href='https://ko-fi.com/P5P44C9C3' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=2' border='0' alt='Invítame a un café' /></a>
