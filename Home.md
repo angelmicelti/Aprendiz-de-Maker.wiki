@@ -24,5 +24,7 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Concentrador para tiras Neopixel](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/20.-PCB-concentradora-de-tiras-LED)
 * ## [Hoguera con led RGB e inteligencia artificial](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/21.-Hoguera-con-Arduino-y-AI)  
 * ## [Rótulo luminoso para la ExpoVilladiego 2024](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/22.-R%C3%B3tulo-luminoso-para-ExpoVilladiego-2024)
+* ## [Control de matriz de ledes P10](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/[22.-R%C3%B3tulo-luminoso-para-ExpoVilladiego-2024](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/23.-Texto-en-matriz-P10))
+
 
 <a href='https://ko-fi.com/P5P44C9C3' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=2' border='0' alt='Invítame a un café' /></a>
