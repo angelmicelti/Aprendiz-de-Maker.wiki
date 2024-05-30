@@ -8,4 +8,4 @@ FOTO:
 
 VÍDEO: 
 
-[![Vídeo 1 sobre el panel P10](https://img.youtube.com/vi/4h6S38uISGgDC0Zw/0.jpg)](https://www.youtube.com/watch?v=4h6S38uISGgDC0Zw)
+[![Vídeo 1 sobre el panel P10](https://img.youtube.com/vi/1U4DlLN2p44/0.jpg)](https://www.youtube.com/watch?v=1U4DlLN2p44)
