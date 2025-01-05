@@ -2,6 +2,8 @@ Bienvenidos a este humilde repositorio, con los "trasteos" y "enreos" de un apre
 
 Electrónica analógica, electrónica digital, impresión 3D... siempre ensayando y aprendiendo, muchas veces metiendo la pata y seguro que, para algunos, creador de tonterías.
 
+<a href='https://ko-fi.com/P5P44C9C3' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=2' border='0' alt='Invítame a un café' /></a>
+
 * ## [CucoCB](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/01.-CucoCB)
 * ## [Circuito Bit](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/02.-Circuito-bit)
 * ## [Display de 7 segmentos modelo 1](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/03.-Display-de-7-segmentos-modelo-1)
