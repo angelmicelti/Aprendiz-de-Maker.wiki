@@ -29,7 +29,9 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Control de matriz de ledes P10](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/23.-Texto-en-matriz-P10)
 * ## [Navidad 2024: locura de IoT](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/24.-Navidad-2024). 
 
-* ## 
+* ## [Tuneando el tren de la Navidad](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/25.-Tuneando-el-tren-de-la-Navidad)
+
+
 
 
 <a href='https://ko-fi.com/P5P44C9C3' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=2' border='0' alt='Invítame a un café' /></a>
