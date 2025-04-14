@@ -28,8 +28,10 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Rótulo luminoso para la ExpoVilladiego 2024](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/22.-R%C3%B3tulo-luminoso-para-ExpoVilladiego-2024)
 * ## [Control de matriz de ledes P10](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/23.-Texto-en-matriz-P10)
 * ## [Navidad 2024: locura de IoT](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/24.-Navidad-2024). 
-
 * ## [Tuneando el tren de la Navidad](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/25.-Tuneando-el-tren-de-la-Navidad)
+* ## [Comprobador para display de 7 segmentos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/26.-Comprobador-de-displays-de-7-segmentos)
+* ## [Driver para display de 7 segmentos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/27.-Driver-para-display-de-7-segmentos)
+
 
 
 
