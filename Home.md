@@ -31,6 +31,8 @@ Electrónica analógica, electrónica digital, impresión 3D... siempre ensayand
 * ## [Tuneando el tren de la Navidad](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/25.-Tuneando-el-tren-de-la-Navidad)
 * ## [Comprobador para display de 7 segmentos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/26.-Comprobador-de-displays-de-7-segmentos)
 * ## [Driver para display de 7 segmentos](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/27.-Driver-para-display-de-7-segmentos)
+* ## [Detector de oscuridad sobre placa PCB](https://github.com/angelmicelti/Aprendiz-de-Maker/wiki/28.-Detector-de-luz-sobre-placa-PCB)
+
 
 
 
